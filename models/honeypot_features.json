@@ -1,0 +1,41 @@
+{
+  "feature_names": [
+    "skill_career_overlap",
+    "ai_skill_vs_ai_work_gap",
+    "seniority_mismatch",
+    "timeline_flag",
+    "yoe_vs_career_gap",
+    "expert_zero_dur_count",
+    "skill_assessment_consistency",
+    "ownership_mismatch",
+    "skills_per_year",
+    "career_domain_jumps",
+    "desc_entropy",
+    "summary_entropy",
+    "signal_perfection_score"
+  ],
+  "feature_importances": {
+    "ai_skill_vs_ai_work_gap": 0.257586284551577,
+    "skill_career_overlap": 0.20828961194001383,
+    "yoe_vs_career_gap": 0.14523899470555912,
+    "expert_zero_dur_count": 0.11261484301420374,
+    "signal_perfection_score": 0.0960296050372832,
+    "skills_per_year": 0.04882023629153072,
+    "desc_entropy": 0.045005593070136275,
+    "timeline_flag": 0.03816448714270456,
+    "summary_entropy": 0.020541748905872948,
+    "career_domain_jumps": 0.01294707484665153,
+    "skill_assessment_consistency": 0.007309465305873584,
+    "ownership_mismatch": 0.0073072049828688534,
+    "seniority_mismatch": 0.0001448502057245657
+  },
+  "recommended_threshold": 0.7,
+  "hard_exclude_threshold": 0.9,
+  "cv_f1_mean": 0.9616750311740502,
+  "cv_f1_std": 0.009789596971732567,
+  "label_counts": {
+    "0": 68980,
+    "1": 458,
+    "None": 30562
+  }
+}
